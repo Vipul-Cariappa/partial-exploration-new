@@ -219,3 +219,9 @@ module timer
 	[] (t>=deadline) -> (t'=t);
 	
 endmodule
+
+label "target" = ((s1 = 12) & (s2 = 12));
+
+rewards "default"
+    s1=12 & s2=12: 1;
+endrewards

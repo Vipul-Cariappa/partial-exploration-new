@@ -267,3 +267,5 @@ module timer
 	[done] l=4 -> (t'=deadline+1);
 	
 endmodule
+
+label target = !(l=4&ip=2)&t>=deadline;

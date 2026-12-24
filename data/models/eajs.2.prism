@@ -101,3 +101,4 @@ rewards "utilityLocal"
 
 endrewards
 
+label "target" = loc_1=crit&t_1=0&!failure_1&!((battery_load=0));
